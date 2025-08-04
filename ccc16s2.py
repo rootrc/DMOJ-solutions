@@ -1,0 +1,5 @@
+question = int(input())
+num = int(input())
+citizens1 = sorted(map(int, input().split()))
+citizens2 = sorted(map(int, input().split()))
+print(sum([max(citizens1.pop(0 if question-1 else -1), citizens2.pop()) for i in range(num)]))

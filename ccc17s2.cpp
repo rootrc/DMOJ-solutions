@@ -1,0 +1,28 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int N;
+
+int main() {
+    ios_base::sync_with_stdio(0);
+    cin.tie(0);
+	cin >> N;
+	vector <int> tides(N, 0);
+	for (int i = 0; i < N; i++)
+	{
+		int a;
+		cin >> a;
+		tides[i] = a;
+	}
+	sort(tides.begin(), tides.end());
+	int j = ceil(N / 2.0);
+	for (int i = j - 1; i >= 0; i--)
+	{
+		cout << tides[i] << " ";
+		if (j < N)
+		{
+			cout << tides[j] << " ";
+			j++;
+		}
+	}
+}
